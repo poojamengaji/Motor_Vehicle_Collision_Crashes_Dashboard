@@ -1,7 +1,6 @@
 # Motor Vehicle Collision Crashes Dashboard
 
 **PCDA Final Project**  
-By **Pooja Mengaji** & **Bipika Sapkota**
 
 **Project Presentation uploaded on Google Drive**
 https://drive.google.com/file/d/1G6K4d7bxMYRV8D1Zu8y75pcreQHKGyJT/view?usp=sharing
